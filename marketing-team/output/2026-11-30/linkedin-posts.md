@@ -30,7 +30,7 @@ Agent: linkedin-content-writer | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 > Getting out of Poinciana for work:
 > → SunRail Poinciana station, 5025 S. Rail Ave. It's the southern end of the line, so every train heads north toward Orlando. SunRail lists parking as free.
 > → Poinciana Parkway (SR 538). A CFX toll road with all-electronic tolls (E-PASS or Pay-By-Plate).
-> → What's planned: CFX's 2027–2031 work plan, approved June 2026, includes extending SR 538 toward CR 532 and I-4. There's no construction start date yet.
+> → What's planned: CFX's 2027–2031 work plan, approved June 2026, includes extending SR 538 about 3.1 miles to CR 532. A separate FDOT project, the I-4 Poinciana Connector, would link CR 532 to I-4. Neither has a construction start date yet.
 >
 > Before you make an offer, look up the parcel on the Osceola or Polk Property Appraiser site. It takes two minutes, and it tells you which tax bill and school district you're signing up for.
 >
@@ -45,7 +45,7 @@ Agent: linkedin-content-writer | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 **Fill / confirm before posting:**
 - [ ] APV dues of $1,200/yr: confirm on [APV Homeowner Information](https://apvcommunity.com/homeowner-information). APV budget documents also show a monthly figure with and without cable.
 - [ ] SunRail address and free parking: [SunRail: Poinciana station](https://sunrail.com/station/poinciana/)
-- [ ] SR 538 extension still listed with no start date: [CFX work plan release](https://www.cfxway.com/agency-information/newsroom/news-releases/cfxs-new-five-year-work-plan-positions-major-transportation-projects-to-keep-central-florida-moving/) and [CFX CR 532 page](https://www.cfxway.com/cr-532/). If a start date has been announced, update the line and cite it.
+- [ ] SR 538 extension still listed with no start date: [CFX work plan release](https://www.cfxway.com/agency-information/newsroom/news-releases/cfxs-new-five-year-work-plan-positions-major-transportation-projects-to-keep-central-florida-moving/) and [CFX CR 532 page](https://www.cfxway.com/cr-532/). If a start date has been announced, update the line and cite it. Also check [Moving I-4 Forward: Project 5](https://movingi4forward.com/project-5/) for the I-4 Poinciana Connector status.
 - [ ] Optional: add commute minutes only from Google Maps (weekday 7:30 a.m.), e.g. "Poinciana to [employer area]: [__] min (Google Maps, [date])".
 - [ ] Optional cost-of-living line (only with sourced numbers): "Poinciana median sale price [$__] vs. Orlando [$__] (Stellar MLS, Oct 2026)."
 - Fair Housing: the post describes taxes, services, amenities and roads. It doesn't say who the area suits. Keep it that way.
@@ -83,7 +83,7 @@ Agent: linkedin-content-writer | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 > 2. Insurance quotes vary a lot by roof age and location. Get a real quote before you write an offer.
 > 3. APV dues are small, but they're a fixed cost. Budget for them.
 >
-> Change the price, rate or rent and the answer changes. That's why every deal gets its own numbers.
+> Change the price, rate or rent and the answer changes. That's why every deal gets its own numbers. Check tax estimates with the county property appraiser, and talk to your CPA about your own situation.
 >
 > Comment and I'll send the breakdown template.
 >
@@ -149,20 +149,20 @@ Agent: linkedin-content-writer | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 
 **Post text:**
 
-> Poinciana homes are taking longer to sell.
+> How long are Poinciana homes taking to sell? Here are October's numbers.
 >
-> Median days on market in Poinciana: [__] days (Stellar MLS, Oct 2026). Last October it was [__].
+> Median days on market in Poinciana: [__] days (Stellar MLS, Oct 2026). Last October it was [__] (Stellar MLS, Oct 2025).
 >
 > Months of supply: [__] (Stellar MLS, Oct 2026).
 >
-> The 30-yr fixed rate: [__]% (Freddie Mac PMMS, week of [___]).
+> The national average 30-yr fixed rate: [__]% (Freddie Mac PMMS, week of [___]).
 >
 > Why it matters:
-> When homes sit longer, buyers have more options and more time to compare. Sellers are competing with the listing down the street, not just the price they hoped for.
+> Days on market and months of supply show who has more room. More of each gives buyers more time to compare. Less of each tilts things toward sellers. Either way, sellers are competing with the listing down the street, not just the price they hoped for.
 >
 > What to do about it:
-> → Sellers: price it right in the first two weeks. Price cuts later usually cost more than pricing right on day one.
-> → Buyers and investors: more time on market can mean more room to negotiate on repairs, closing costs or rate buydowns. Ask for it in writing.
+> → Sellers: price it right from day one. Adjusting later is harder than pricing right at the start.
+> → Buyers and investors: if homes are sitting longer, there may be room to negotiate on repairs, closing costs or rate buydowns. Ask for it in writing.
 > → Everyone: split the data by county. Osceola-side and Polk-side homes carry different tax bills, so the same price doesn't mean the same monthly cost.
 >
 > One month of data isn't a trend. I'll keep tracking it.
@@ -179,7 +179,7 @@ Agent: linkedin-content-writer | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 - [ ] `[Poinciana median DOM — Stellar MLS, Oct 2026]` and `[same, Oct 2025]`
 - [ ] `[Poinciana months of supply — Stellar MLS, Oct 2026]`
 - [ ] `[30-yr rate — Freddie Mac PMMS, week of ___]` (freddiemac.com/pmms, latest weekly release)
-- [ ] **Check the direction first.** The hook says "taking longer". If MLS shows DOM is flat or down from last October, rewrite the first line (e.g. "Poinciana homes are selling faster than last fall") and flip the "Why it matters" lines to match. Don't publish a hook the data doesn't support.
+- [ ] Compliance-reviewer rewrote the hook and "Why it matters" lines so they're direction-neutral. If you add a direction ("up" or "down"), it must match your MLS pull.
 - [ ] Do NOT use the unconfirmed leads in the snapshot (the competitor-site median, Zillow ZHVI, or the PMMS snippet) in place of your own pull.
-- [ ] "Price cuts later usually cost more" is general advice, not a stat. If compliance wants it softer, change it to "Adjusting later is harder than pricing right on day one."
+- [ ] The "price cuts usually cost more" line was softened by compliance-reviewer to general advice.
 - Word count is about 200 with the brackets filled.

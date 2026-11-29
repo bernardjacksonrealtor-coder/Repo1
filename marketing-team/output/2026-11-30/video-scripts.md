@@ -3,9 +3,9 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 
 ## Notes to Bernard (read first)
 - **No numbers are filled in.** None of the market snapshot is verified yet (Redfin and Freddie Mac were blocked). Wherever a script needs a number it says `[placeholder — source]`. Fill it from your MLS pull or the source page, add the source and month on screen, or cut the line. If you can't fill it by posting day, film the no-number version given in each script.
-- **Event dates come from the local brief**, which was checked against search results only. Open each source link and confirm the date and time before posting Script 5.
+- **Event dates come from the local brief**, which was checked against search results only. Open each source link and confirm the date and time before posting Script 4.
 - **Brokerage on screen, every video:** keep a lower-third `Bernard Jackson, REALTOR® | LPT Realty` up for the whole video (or at least the first 3 seconds and the last 5). Every spoken close ends with "Bernard Jackson, LPT Realty."
-- **Fastest filming order (one loop, about 2 hours):** Vance Harmon Park area / Cypress Pkwy (Scripts 1, 3) → a street of your own listing or your own neighborhood (Scripts 2, 4) → SunRail Poinciana station (B-roll) → downtown Kissimmee at dusk (Script 5). Shoot the talking parts vertical (9:16), at eye level, with the phone mic or a clip mic. Grab every B-roll clip at 3–5 seconds.
+- **Fastest filming order (one loop, about 2 hours):** Vance Harmon Park area / Cypress Pkwy (Scripts 1, 2) → one of your own listings or a street you have permission to film (Script 3) → SunRail Poinciana station (Script 5) → downtown Kissimmee at dusk (Script 4). Shoot the talking parts vertical (9:16), at eye level, with the phone mic or a clip mic. Grab every B-roll clip at 3–5 seconds.
 - **Homes on camera:** film only your own listings, public streets, or homes with the owner's okay. Don't show house numbers or other agents' listings and signs.
 
 ## Posting plan
@@ -27,7 +27,7 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 
 **Hook (0–3 sec)**
 - Spoken: "Two Poinciana rentals can look the same and have different tax bills. Here's why."
-- On-screen text: `SAME TOWN. DIFFERENT TAX BILL.`
+- On-screen text: `SAME COMMUNITY. DIFFERENT TAX BILL.`
 
 **Beat 1 (3–15 sec): The county line**
 "Poinciana isn't a city. It's split between Osceola and Polk counties. Which side the house is on sets the property tax bill."
@@ -39,8 +39,8 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 - Optional, only if verified: `Median rent: [placeholder — Stellar MLS leases, Oct 2026]`
 
 **Beat 3 (30–40 sec): The check**
-"Before you make an offer, pull the parcel on the county property appraiser site. Then run the numbers with that county's tax bill, not a guess."
-- On-screen: `Check the parcel first: Polk PA / Osceola PA`
+"Before you make an offer, pull the parcel on the county property appraiser site. Then run the numbers with that county's tax bill, not a guess. Your CPA can tell you how it fits your situation."
+- On-screen: `Check the parcel first: Polk PA / Osceola PA` + `Confirm tax estimates with the county and your CPA`
 
 **CTA + sign-off (40–45 sec)**
 "Comment MATH and I'll run the numbers on a Poinciana address for you. Bernard Jackson, LPT Realty."
@@ -52,7 +52,7 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 
 **Caption**
 > Poinciana sits in two counties. For an investor, that's not trivia. It's your tax bill, and your tax bill is part of every rental's monthly math.
-> Before you offer, check which county the parcel is in and run the numbers with that county's taxes.
+> Before you offer, check which county the parcel is in and run the numbers with that county's taxes. Confirm tax estimates with the county property appraiser, and talk to your CPA about your own situation.
 > Comment MATH and I'll run the numbers on an address for you.
 > Bernard Jackson, REALTOR® | LPT Realty
 > #Poinciana #CentralFloridaRealEstate #RealEstateInvesting #OsceolaCounty #PolkCounty
@@ -65,12 +65,12 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 **Audience:** Local (all) | **Length:** about 55 sec | **Post:** Tue Dec 1 | **CTA:** COUNTY
 
 **Hook (0–3 sec)**
-- Spoken: "You can live in Poinciana and not know which county you're in. Most people guess wrong."
+- Spoken: "You can live in Poinciana and not know which county you're in. Do you know yours?"
 - On-screen text: `POINCIANA IS IN 2 COUNTIES`
 
 **Beat 1 (3–18 sec): The split**
-"Poinciana is unincorporated. No city hall. The Osceola–Polk county line runs right through it, and most of the villages are on the Polk side."
-- On-screen: `Unincorporated. Osceola + Polk. Most villages: Polk side.`
+"Poinciana is unincorporated. No city hall. The Osceola–Polk county line runs right through it."
+- On-screen: `Unincorporated. Osceola + Polk.`
 
 **Beat 2 (18–38 sec): What changes**
 "Three things change with the county: your property tax bill, your county services, and your school district. Same community, same APV. Different county rules."
@@ -95,7 +95,7 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 > Bernard Jackson, REALTOR® | LPT Realty
 > #Poinciana #PoincianaFL #OsceolaCounty #PolkCounty #PoincianaIn60Seconds
 
-**Compliance flags:** No school rankings or "good schools" claims. Don't name a village count per county (it's unconfirmed). "Most villages are on the Polk side" is from the local brief (Wikipedia citing APV). Keep it, or drop it if compliance wants a primary source.
+**Compliance flags:** No school rankings or "good schools" claims. Don't name a village count per county (it's unconfirmed). "Most villages are on the Polk side" was removed by compliance-reviewer: the only source is Wikipedia citing APV, not a primary APV source. Add it back only if you confirm it on an APV page and cite it.
 
 ---
 
@@ -116,7 +116,7 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 - On-screen: `2. Roof. AC. Updates. Lot.`
 
 **Beat 3 (28–38 sec): Day-one price**
-"And timing. Buyers right now compare everything on the market. A house priced right on day one gets looked at. One priced off gets skipped."
+"And timing. Buyers compare everything on the market. A house priced right on day one gets looked at. One priced off is easier to skip."
 - On-screen: `3. Priced right on day one`
 - Optional, only if verified: `Median days on market: [placeholder — Stellar MLS, Oct 2026]`
 
@@ -199,7 +199,7 @@ Agent: video-scriptwriter | Drafted 2026-11-29 | Status: DRAFT, needs `complianc
 **Beat 2 (15–30 sec): Number two**
 "Number two: the full monthly payment on a home you'd actually buy here. Principal, interest, taxes, insurance and APV dues. That depends on the price, today's rate, and which county the house is in."
 - On-screen: `#2 Full payment = P + I + taxes + insurance + APV dues`
-- Optional, only if verified: `30-yr rate: [placeholder — Freddie Mac PMMS, week of ___]`
+- Optional, only if verified: `30-yr rate, national avg: [placeholder — Freddie Mac PMMS, week of ___]`
 
 **Beat 3 (30–38 sec): The honest answer**
 "Put those side by side. That gap is the real answer. Not a headline, not a guess."

@@ -58,7 +58,7 @@ Agent: google-business-manager | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 
 ## 2. Q&A seeding: 10 pairs
 
-Post the question from a personal account only if Google still allows owner-seeded questions on your profile; otherwise use these as website FAQ. Answer from the business account. Keep answers short and don't promise outcomes.
+Don't post questions from a personal account. That makes it look like a customer asked, which is misleading. If Google still lets the business owner add FAQs on your profile, add them from the business account as owner FAQs. Otherwise use these as a website FAQ. Keep answers short and don't promise outcomes.
 
 **1. Do you work with first-time buyers in Poinciana?**
 Yes. I'm a REALTOR® with the ABR® (Accredited Buyer's Representative) designation. I'll walk you through each step, from getting pre-approved to closing. Call and we'll set up a first meeting. – Bernard Jackson, LPT Realty
@@ -76,13 +76,13 @@ Both. Poinciana is unincorporated and the county line runs through it. Taxes and
 Kissimmee, Davenport, Windermere, Haines City and the Celebration area. Poinciana is my home base. – Bernard Jackson, LPT Realty
 
 **6. Do you work with investors?**
-Yes. I help investors buy in Central Florida for long-term and short-term rental. Rental rules depend on the county and the community, so we check them before you make an offer. – Bernard Jackson, LPT Realty
+Yes. I help investors buy in Central Florida for long-term and short-term rental. Rental rules depend on the county and the community, so we check them before you make an offer. For short-term rental licensing, taxes and legal questions, check with the county and talk to your CPA or attorney. – Bernard Jackson, LPT Realty
 
 **7. I'm renting in Kissimmee. How do I know if I'm ready to buy?**
 Start with a rent-vs-own comparison and a talk with a lender. I can run the numbers with you and connect you with lenders to compare. Call me to get started. – Bernard Jackson, LPT Realty
 
 **8. What are APV dues, and do all Poinciana homes pay them?**
-The Association of Poinciana Villages (APV) funds shared amenities like community centers, pools and the Vance Harmon Complex. Homes in the villages pay annual dues. Check your APV notice for your exact amount. – Bernard Jackson, LPT Realty
+The Association of Poinciana Villages (APV) funds shared amenities like community centers, pools and the Vance Harmon Complex. Homes and lots inside the APV villages pay annual dues. Not every home with a Poinciana address is inside the APV villages, so check the property's records. Check your APV notice for your exact amount. – Bernard Jackson, LPT Realty
 
 **9. Do I have to sign an agreement before you show me homes?**
 Yes. Buyers sign a written agreement with their agent before touring homes. I'll go over every term with you first, and what I'm paid is negotiable. – Bernard Jackson, LPT Realty

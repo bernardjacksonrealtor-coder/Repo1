@@ -86,9 +86,9 @@ Agent: neighborhood-expert | Drafted 2026-11-29 | Status: DRAFT, needs `complian
 
 **Draft post:**
 > Poinciana Parkway is getting longer. On paper, anyway.
-> In June, CFX approved its 2027–2031 work plan. It includes extending SR 538 toward CR 532 and I-4.
-> There's no construction start date yet. I'll post when there is.
-> Want to know how road plans line up with your street? Tell me your street and I'll tell you what sold near you.
+> In June 2026, CFX approved its 2027–2031 work plan. It includes extending SR 538 about 3.1 miles to CR 532. A separate FDOT project, the I-4 Poinciana Connector, would link CR 532 to I-4.
+> There's no construction start date for either yet. I'll post when there is.
+> Comment ROADS and I'll send you the CFX project page so you can follow it yourself.
 > Bernard Jackson, REALTOR® | LPT Realty
 
 ---
@@ -102,7 +102,7 @@ Agent: neighborhood-expert | Drafted 2026-11-29 | Status: DRAFT, needs `complian
 - **CTA:** Tell me your street and I'll tell you what sold near you.
 
 ### Spotlight B: Osceola side vs. Polk side
-- Poinciana is unincorporated and split between Osceola and Polk counties. Most villages are in Polk. Wikipedia, citing APV, puts four villages in Osceola and six in Polk. **I couldn't confirm the village-by-village numbers from a primary APV source, so they aren't listed here.** Source: [Poinciana, Florida (Wikipedia)](https://en.wikipedia.org/wiki/Poinciana,_Florida)
+- Poinciana is unincorporated and split between Osceola and Polk counties. (Research note, do not publish: Wikipedia, citing APV, says most villages are in Polk; puts four villages in Osceola and six in Polk. **I couldn't confirm the village-by-village numbers from a primary APV source, so they aren't listed here.**) Source: [Poinciana, Florida (Wikipedia)](https://en.wikipedia.org/wiki/Poinciana,_Florida)
 - **What changes with the county:** property taxes, county services, and the school district.
 - **Check an address:** [Polk County Property Appraiser search](https://www.polkflpa.gov/CamaSearch.aspx) · [Osceola County Property Appraiser (county page with link to search)](https://www.osceola.org/Government/County-Administration/County-Offices/Property-Appraiser)
 - **Schools:** use the district's official zoning tools, not rankings.
@@ -123,7 +123,7 @@ Agent: neighborhood-expert | Drafted 2026-11-29 | Status: DRAFT, needs `complian
 ## 4. FAQ: 8 questions locals ask
 
 **1. Is Poinciana in Osceola or Polk County?**
-Both. Poinciana is unincorporated and the county line runs through it. Most villages are on the Polk side. Look up the parcel with the [Polk Property Appraiser](https://www.polkflpa.gov/CamaSearch.aspx) or the [Osceola Property Appraiser](https://www.osceola.org/Government/County-Administration/County-Offices/Property-Appraiser) to know for sure.
+Both. Poinciana is unincorporated and the county line runs through it. Look up the parcel with the [Polk Property Appraiser](https://www.polkflpa.gov/CamaSearch.aspx) or the [Osceola Property Appraiser](https://www.osceola.org/Government/County-Administration/County-Offices/Property-Appraiser) to know for sure.
 
 **2. Is Poinciana its own city?**
 No. It's an unincorporated community. Services come from Osceola or Polk County, depending on the address. The Association of Poinciana Villages (APV) runs the community's shared amenities. Source: [Wikipedia](https://en.wikipedia.org/wiki/Poinciana,_Florida)

@@ -32,12 +32,12 @@ Agent: facebook-content-writer | Drafted 2026-11-29 | Status: DRAFT, needs `comp
 **Category:** Local expert | **Audience:** Seller, renter, investor (anyone with a Poinciana address)
 
 **Hook options (pick one):**
-- A: "Your Poinciana address might be in Polk County. Most people never check."
+- A: "Your Poinciana address might be in Polk County. Have you checked?"
 - B: "Two neighbors in Poinciana can pay taxes to two different counties."
 - C: "Quick question: is your house on the Osceola side or the Polk side?"
 
 **Body:**
-Poinciana isn't a city. It's an unincorporated community, and the Osceola–Polk county line runs right through it. Most of the villages sit on the Polk side.
+Poinciana isn't a city. It's an unincorporated community, and the Osceola–Polk county line runs right through it.
 
 Which side you're on decides three things: your property tax bill, your county services, and your school district.
 
@@ -69,9 +69,9 @@ A year ago that number was [MEDIAN DAYS ON MARKET — Stellar MLS, Oct 2025] (St
 
 Here's what that means if you're thinking about selling.
 
-When homes sit longer, buyers have more to compare. They open five tabs and look at your house next to four others. The ones that sell are priced right on day one, not after two price cuts.
+Whichever way that number moves, buyers compare. They open five tabs and look at your house next to four others. Pricing right on day one beats chasing the market with price cuts.
 
-The first two weeks get the most eyes. Don't spend them testing a number.
+Your listing is only new once. Don't spend those first weeks testing a number.
 
 **CTA:** Comment VALUE and I'll send your home's price range.
 
@@ -84,7 +84,7 @@ Bernard Jackson, REALTOR® | LPT Realty
 **Bernard: FILL before posting:**
 - [MEDIAN DAYS ON MARKET — Stellar MLS, Oct 2026]: pull Poinciana closed sales, Osceola + Polk combined.
 - [MEDIAN DAYS ON MARKET — Stellar MLS, Oct 2025]: same search, a year earlier.
-- **Copy fix after you pull the numbers:** if this year's number is lower, change the line "When homes sit longer" to "Even when homes move faster" so the post matches the data. If you can't pull both numbers, skip this post. Don't swap in a number from the snapshot's "leads" table.
+- Compliance-reviewer made the body direction-neutral, so it fits whether DOM went up or down. If you can't pull both numbers, skip this post. Don't swap in a number from the snapshot's "leads" table.
 
 ---
 
@@ -117,7 +117,7 @@ Bernard Jackson, REALTOR® | LPT Realty
 ## Post 4: Wed Dec 2, 8–9 AM ET
 **Category:** Investor | **Audience:** Investor
 
-**Hook:** "Cap rate fits in one line. Most investors still get it wrong."
+**Hook:** "Cap rate fits in one line. It's still easy to get wrong."
 
 **Body:**
 Cap rate = net operating income ÷ purchase price.
@@ -127,6 +127,8 @@ Net operating income is the yearly rent minus the costs of running the property:
 The mistake I see most: using last year's tax bill or the seller's tax bill. In Florida, the tax bill can change after a sale, so estimate the tax on your purchase price.
 
 In Poinciana, run it twice. A house on the Osceola side and one on the Polk side can come out differently, because the county changes the tax bill.
+
+Check any tax estimate with the county property appraiser, and talk to your CPA about your own situation.
 
 **CTA:** Comment CAP and I'll send you my one-page cap rate worksheet.
 
@@ -148,7 +150,7 @@ Bernard Jackson, REALTOR® | LPT Realty
 **Body:**
 ABR® stands for Accredited Buyer's Representative. It's extra training in one thing: working for the buyer.
 
-When you buy, the listing agent's job is the seller. Someone should be in your corner too, asking the questions you don't know to ask. Which county is this house in? What's the APV bill? What will the taxes look like after I buy?
+When you buy, the listing agent was hired by the seller. Someone should be in your corner too, asking the questions you don't know to ask. Which county is this house in? What's the APV bill? What will the taxes look like after I buy?
 
 That's why I got the designation. Most of my calls start with someone saying, "I don't even know where to start." That's a good place to start.
 
@@ -170,7 +172,7 @@ Bernard Jackson, REALTOR® | LPT Realty
 **Hook:** "Thinking about listing in December? Decorate like a hotel, not like the North Pole."
 
 **Body:**
-Buyers shopping in December are usually serious. Nobody tours houses during the holidays for fun.
+If someone tours your house during the holidays, they likely have a real reason to move.
 
 A few things to know if you list now:
 - Keep the decor light. One tree, simple lights. Too much clutter hides the rooms buyers are paying for.
@@ -224,7 +226,9 @@ Bernard Jackson, REALTOR® | LPT Realty
 **Body:**
 The median Poinciana home sold for [MEDIAN PRICE — Stellar MLS, Oct 2026] in October (Stellar MLS, Oct 2026).
 
-At [30-YR RATE — Freddie Mac PMMS, week of ___], the payment on that home comes to about [EST. MONTHLY PAYMENT — Bernard to calculate] a month, before your own taxes, insurance and APV dues.
+At the national average 30-year fixed rate of [30-YR RATE — Freddie Mac PMMS, week of ___], with [DOWN PAYMENT %] down, principal and interest on that home come to about [EST. MONTHLY PAYMENT — Bernard to calculate] a month, before your own taxes, insurance and APV dues.
+
+Example only, not a loan offer. The rate shown is a national average, not an APR. A lender will quote your actual rate, APR and payment.
 
 That's the honest rent-vs-own comparison. Sometimes owning wins. Sometimes renting another year is the smarter move. It depends on your down payment, your credit, and which county the house is in.
 
@@ -242,7 +246,9 @@ Bernard Jackson, REALTOR® | LPT Realty
 - [MEDIAN RENT — Stellar MLS leases, Oct 2026]: single-family leases, Poinciana.
 - [MEDIAN PRICE — Stellar MLS, Oct 2026]: Poinciana closed sales, Osceola + Polk combined.
 - [30-YR RATE — Freddie Mac PMMS, week of ___]: read it on freddiemac.com/pmms and fill in the week.
-- [EST. MONTHLY PAYMENT — Bernard to calculate]: principal and interest only, and state the down payment you assumed (for example, "with X% down"). Add the assumption to the post.
+- [DOWN PAYMENT %]: the down payment you assumed for the calculation.
+- [EST. MONTHLY PAYMENT — Bernard to calculate]: principal and interest only, 30-year fixed, at the PMMS rate and the down payment above.
+- **Check with LPT compliance before posting.** A monthly payment plus down payment is a Truth in Lending (Reg Z) "trigger term" combination in consumer credit ads. The example disclaimer was added, but LPT should confirm the wording.
 - Don't use any figure from the snapshot's "Unconfirmed leads" table.
 
 ---
